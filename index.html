@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Just One Question</title>
+
+<style>
+
+body{
+    background: linear-gradient(to right,#2c3e50,#4ca1af);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    color:white;
+}
+
+.box{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+    width:320px;
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:10px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    padding:10px 20px;
+    background:#ff6b6b;
+    border:none;
+    border-radius:5px;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff4b4b;
+}
+
+#error{
+    color:#ffb3b3;
+}
+
+</style>
+
+<script>
+
+function check(){
+
+let name = document.getElementById("name").value.toLowerCase().trim();
+let call = document.getElementById("call").value.toLowerCase().trim();
+
+if((name=="jitu" || name=="jetu"|| name=="jeetu") && call=="milo"){
+    window.location.href="sorry.html";
+}
+
+else{
+    document.getElementById("error").innerText=" Mila,try small cases";
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Before entering...</h2>
+<h3>try small case</h3>
+
+
+<p>Your nickname?</p>
+<input id="name" type="text">
+
+<p>What name did upayan call you by?</p>
+<input id="call" type="text">
+
+<button onclick="check()">Enter</button>
+
+<p id="error"></p>
+
+</div>
+
+</body>
+</html>
